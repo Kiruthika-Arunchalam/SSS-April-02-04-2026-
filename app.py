@@ -176,7 +176,7 @@ to_port = col4.multiselect("To Port", to_port_list)
      (df["Service"].isin(service)) &
      (df["From_Port"].isin(from_port)) &
      (df["To_Port"].isin(to_port))
- ]
+  ]
 
 
 # # ---------------------------
