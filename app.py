@@ -163,10 +163,10 @@ to_port = col4.multiselect("To Port", to_port_list)
 # # ---------------------------
 # # DEFAULT FILTERS
 # # ---------------------------
-# if not operator: operator = operator_list
-# if not service: service = service_list
-# if not from_port: from_port = from_port_list
-# if not to_port: to_port = to_port_list
+if not operator: operator = operator_list
+if not service: service = service_list
+if not from_port: from_port = from_port_list
+if not to_port: to_port = to_port_list
 
 # # ---------------------------
 # # APPLY FILTERS
