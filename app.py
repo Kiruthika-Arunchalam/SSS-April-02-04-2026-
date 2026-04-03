@@ -171,12 +171,12 @@ to_port = col4.multiselect("To Port", to_port_list)
 # # ---------------------------
 # # APPLY FILTERS
 # # ---------------------------
-# filtered_df = df[
-#     (df["Operator_Code"].isin(operator)) &
-#     (df["Service"].isin(service)) &
-#     (df["From_Port"].isin(from_port)) &
-#     (df["To_Port"].isin(to_port))
-# ]
+ filtered_df = df[
+     (df["Operator_Code"].isin(operator)) &
+     (df["Service"].isin(service)) &
+     (df["From_Port"].isin(from_port)) &
+     (df["To_Port"].isin(to_port))
+ ]
 
 
 # # ---------------------------
